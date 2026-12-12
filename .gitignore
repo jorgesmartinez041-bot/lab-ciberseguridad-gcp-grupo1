@@ -1,0 +1,15 @@
+# Estado de Terraform (contiene secretos)
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+
+# Python
+__pycache__/
+*.pyc
+
+# Credenciales
+*.json
+*.pem
+*.key
